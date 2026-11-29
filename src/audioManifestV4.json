@@ -1,0 +1,1890 @@
+{
+  "fps": 30,
+  "voice": "it-IT-GiuseppeMultilingualNeural",
+  "rate": "+35%",
+  "durationSec": 93.0,
+  "totalFrames": 2844,
+  "audioFile": "audio/voiceover_v4.mp3",
+  "words": [
+    {
+      "text": "Si",
+      "startSec": 0.037,
+      "endSec": 0.167
+    },
+    {
+      "text": "una",
+      "startSec": 0.167,
+      "endSec": 0.296
+    },
+    {
+      "text": "persona",
+      "startSec": 0.296,
+      "endSec": 0.611
+    },
+    {
+      "text": "te",
+      "startSec": 0.611,
+      "endSec": 0.694
+    },
+    {
+      "text": "da",
+      "startSec": 0.694,
+      "endSec": 0.796
+    },
+    {
+      "text": "una",
+      "startSec": 0.796,
+      "endSec": 0.926
+    },
+    {
+      "text": "bolsa",
+      "startSec": 0.926,
+      "endSec": 1.157
+    },
+    {
+      "text": "de",
+      "startSec": 1.157,
+      "endSec": 1.222
+    },
+    {
+      "text": "monedas",
+      "startSec": 1.222,
+      "endSec": 1.602
+    },
+    {
+      "text": "y",
+      "startSec": 1.602,
+      "endSec": 1.667
+    },
+    {
+      "text": "tú",
+      "startSec": 1.667,
+      "endSec": 1.731
+    },
+    {
+      "text": "le",
+      "startSec": 1.732,
+      "endSec": 1.806
+    },
+    {
+      "text": "dejas",
+      "startSec": 1.806,
+      "endSec": 2.056
+    },
+    {
+      "text": "las",
+      "startSec": 2.056,
+      "endSec": 2.185
+    },
+    {
+      "text": "llaves",
+      "startSec": 2.185,
+      "endSec": 2.389
+    },
+    {
+      "text": "de",
+      "startSec": 2.389,
+      "endSec": 2.444
+    },
+    {
+      "text": "tu",
+      "startSec": 2.444,
+      "endSec": 2.518
+    },
+    {
+      "text": "casa",
+      "startSec": 2.518,
+      "endSec": 2.806
+    },
+    {
+      "text": "ya",
+      "startSec": 3.056,
+      "endSec": 3.194
+    },
+    {
+      "text": "tienes",
+      "startSec": 3.194,
+      "endSec": 3.454
+    },
+    {
+      "text": "una",
+      "startSec": 3.454,
+      "endSec": 3.565
+    },
+    {
+      "text": "venta",
+      "startSec": 3.565,
+      "endSec": 3.907
+    },
+    {
+      "text": "Pero",
+      "startSec": 4.176,
+      "endSec": 4.287
+    },
+    {
+      "text": "las",
+      "startSec": 4.287,
+      "endSec": 4.407
+    },
+    {
+      "text": "llaves",
+      "startSec": 4.407,
+      "endSec": 4.63
+    },
+    {
+      "text": "no",
+      "startSec": 4.63,
+      "endSec": 4.722
+    },
+    {
+      "text": "bastan",
+      "startSec": 4.722,
+      "endSec": 5.056
+    },
+    {
+      "text": "puedes",
+      "startSec": 5.259,
+      "endSec": 5.472
+    },
+    {
+      "text": "tener",
+      "startSec": 5.472,
+      "endSec": 5.639
+    },
+    {
+      "text": "una",
+      "startSec": 5.639,
+      "endSec": 5.75
+    },
+    {
+      "text": "copia",
+      "startSec": 5.75,
+      "endSec": 5.963
+    },
+    {
+      "text": "guardada",
+      "startSec": 5.963,
+      "endSec": 6.352
+    },
+    {
+      "text": "y",
+      "startSec": 6.574,
+      "endSec": 6.63
+    },
+    {
+      "text": "para",
+      "startSec": 6.63,
+      "endSec": 6.843
+    },
+    {
+      "text": "eso",
+      "startSec": 6.843,
+      "endSec": 6.991
+    },
+    {
+      "text": "se",
+      "startSec": 6.991,
+      "endSec": 7.083
+    },
+    {
+      "text": "firma",
+      "startSec": 7.083,
+      "endSec": 7.324
+    },
+    {
+      "text": "un",
+      "startSec": 7.324,
+      "endSec": 7.444
+    },
+    {
+      "text": "título",
+      "startSec": 7.444,
+      "endSec": 7.713
+    },
+    {
+      "text": "de",
+      "startSec": 7.713,
+      "endSec": 7.778
+    },
+    {
+      "text": "propiedad",
+      "startSec": 7.778,
+      "endSec": 8.222
+    },
+    {
+      "text": "Pero",
+      "startSec": 8.472,
+      "endSec": 8.611
+    },
+    {
+      "text": "tú",
+      "startSec": 8.611,
+      "endSec": 8.694
+    },
+    {
+      "text": "no",
+      "startSec": 8.694,
+      "endSec": 8.787
+    },
+    {
+      "text": "sabes",
+      "startSec": 8.787,
+      "endSec": 9.037
+    },
+    {
+      "text": "si",
+      "startSec": 9.037,
+      "endSec": 9.093
+    },
+    {
+      "text": "el",
+      "startSec": 9.093,
+      "endSec": 9.148
+    },
+    {
+      "text": "dinero",
+      "startSec": 9.148,
+      "endSec": 9.398
+    },
+    {
+      "text": "es",
+      "startSec": 9.398,
+      "endSec": 9.472
+    },
+    {
+      "text": "real",
+      "startSec": 9.472,
+      "endSec": 9.731
+    },
+    {
+      "text": "ni",
+      "startSec": 9.963,
+      "endSec": 10.028
+    },
+    {
+      "text": "el",
+      "startSec": 10.028,
+      "endSec": 10.102
+    },
+    {
+      "text": "comprador",
+      "startSec": 10.102,
+      "endSec": 10.454
+    },
+    {
+      "text": "sabe",
+      "startSec": 10.454,
+      "endSec": 10.657
+    },
+    {
+      "text": "si",
+      "startSec": 10.657,
+      "endSec": 10.75
+    },
+    {
+      "text": "el",
+      "startSec": 10.75,
+      "endSec": 10.824
+    },
+    {
+      "text": "título",
+      "startSec": 10.824,
+      "endSec": 11.13
+    },
+    {
+      "text": "es",
+      "startSec": 11.13,
+      "endSec": 11.241
+    },
+    {
+      "text": "original",
+      "startSec": 11.241,
+      "endSec": 11.694
+    },
+    {
+      "text": "Necesitas",
+      "startSec": 11.944,
+      "endSec": 12.389
+    },
+    {
+      "text": "a",
+      "startSec": 12.389,
+      "endSec": 12.463
+    },
+    {
+      "text": "alguien",
+      "startSec": 12.463,
+      "endSec": 12.704
+    },
+    {
+      "text": "que",
+      "startSec": 12.704,
+      "endSec": 12.768
+    },
+    {
+      "text": "certifique",
+      "startSec": 12.768,
+      "endSec": 13.176
+    },
+    {
+      "text": "la",
+      "startSec": 13.176,
+      "endSec": 13.241
+    },
+    {
+      "text": "veracidad",
+      "startSec": 13.241,
+      "endSec": 13.63
+    },
+    {
+      "text": "de",
+      "startSec": 13.63,
+      "endSec": 13.685
+    },
+    {
+      "text": "la",
+      "startSec": 13.685,
+      "endSec": 13.741
+    },
+    {
+      "text": "operación",
+      "startSec": 13.741,
+      "endSec": 14.176
+    },
+    {
+      "text": "y",
+      "startSec": 14.472,
+      "endSec": 14.556
+    },
+    {
+      "text": "ese",
+      "startSec": 14.556,
+      "endSec": 14.75
+    },
+    {
+      "text": "es",
+      "startSec": 14.75,
+      "endSec": 14.861
+    },
+    {
+      "text": "el",
+      "startSec": 14.861,
+      "endSec": 14.944
+    },
+    {
+      "text": "trabajo",
+      "startSec": 14.944,
+      "endSec": 15.259
+    },
+    {
+      "text": "del",
+      "startSec": 15.259,
+      "endSec": 15.361
+    },
+    {
+      "text": "Notario",
+      "startSec": 15.361,
+      "endSec": 15.769
+    },
+    {
+      "text": "Pero",
+      "startSec": 16.037,
+      "endSec": 16.148
+    },
+    {
+      "text": "tampoco",
+      "startSec": 16.148,
+      "endSec": 16.454
+    },
+    {
+      "text": "sabes",
+      "startSec": 16.454,
+      "endSec": 16.713
+    },
+    {
+      "text": "si",
+      "startSec": 16.713,
+      "endSec": 16.768
+    },
+    {
+      "text": "el",
+      "startSec": 16.768,
+      "endSec": 16.824
+    },
+    {
+      "text": "origen",
+      "startSec": 16.824,
+      "endSec": 17.111
+    },
+    {
+      "text": "de",
+      "startSec": 17.111,
+      "endSec": 17.213
+    },
+    {
+      "text": "ese",
+      "startSec": 17.213,
+      "endSec": 17.352
+    },
+    {
+      "text": "dinero",
+      "startSec": 17.352,
+      "endSec": 17.667
+    },
+    {
+      "text": "es",
+      "startSec": 17.667,
+      "endSec": 17.778
+    },
+    {
+      "text": "lícito",
+      "startSec": 17.778,
+      "endSec": 18.213
+    },
+    {
+      "text": "Para",
+      "startSec": 18.482,
+      "endSec": 18.657
+    },
+    {
+      "text": "eso",
+      "startSec": 18.657,
+      "endSec": 18.861
+    },
+    {
+      "text": "haces",
+      "startSec": 18.861,
+      "endSec": 19.093
+    },
+    {
+      "text": "una",
+      "startSec": 19.093,
+      "endSec": 19.213
+    },
+    {
+      "text": "Prevención",
+      "startSec": 19.213,
+      "endSec": 19.63
+    },
+    {
+      "text": "del",
+      "startSec": 19.63,
+      "endSec": 19.731
+    },
+    {
+      "text": "Blanqueo",
+      "startSec": 19.732,
+      "endSec": 20.102
+    },
+    {
+      "text": "de",
+      "startSec": 20.102,
+      "endSec": 20.167
+    },
+    {
+      "text": "Capitales",
+      "startSec": 20.167,
+      "endSec": 20.75
+    },
+    {
+      "text": "Además",
+      "startSec": 21.01,
+      "endSec": 21.463
+    },
+    {
+      "text": "no",
+      "startSec": 21.639,
+      "endSec": 21.75
+    },
+    {
+      "text": "sabes",
+      "startSec": 21.75,
+      "endSec": 21.973
+    },
+    {
+      "text": "cuánto",
+      "startSec": 21.973,
+      "endSec": 22.158
+    },
+    {
+      "text": "pedir",
+      "startSec": 22.158,
+      "endSec": 22.362
+    },
+    {
+      "text": "por",
+      "startSec": 22.362,
+      "endSec": 22.473
+    },
+    {
+      "text": "tu",
+      "startSec": 22.473,
+      "endSec": 22.528
+    },
+    {
+      "text": "casa",
+      "startSec": 22.528,
+      "endSec": 22.797
+    },
+    {
+      "text": "así",
+      "startSec": 23.01,
+      "endSec": 23.195
+    },
+    {
+      "text": "que",
+      "startSec": 23.195,
+      "endSec": 23.26
+    },
+    {
+      "text": "recopilas",
+      "startSec": 23.26,
+      "endSec": 23.686
+    },
+    {
+      "text": "a",
+      "startSec": 23.686,
+      "endSec": 23.723
+    },
+    {
+      "text": "cuánto",
+      "startSec": 23.723,
+      "endSec": 23.917
+    },
+    {
+      "text": "se",
+      "startSec": 23.917,
+      "endSec": 24.0
+    },
+    {
+      "text": "venden",
+      "startSec": 24.0,
+      "endSec": 24.223
+    },
+    {
+      "text": "otras",
+      "startSec": 24.223,
+      "endSec": 24.436
+    },
+    {
+      "text": "casas",
+      "startSec": 24.436,
+      "endSec": 24.667
+    },
+    {
+      "text": "cerca",
+      "startSec": 24.667,
+      "endSec": 24.871
+    },
+    {
+      "text": "de",
+      "startSec": 24.871,
+      "endSec": 24.936
+    },
+    {
+      "text": "la",
+      "startSec": 24.936,
+      "endSec": 25.0
+    },
+    {
+      "text": "tuya",
+      "startSec": 25.0,
+      "endSec": 25.278
+    },
+    {
+      "text": "haces",
+      "startSec": 25.5,
+      "endSec": 25.75
+    },
+    {
+      "text": "una",
+      "startSec": 25.75,
+      "endSec": 25.862
+    },
+    {
+      "text": "valoración",
+      "startSec": 25.862,
+      "endSec": 26.232
+    },
+    {
+      "text": "de",
+      "startSec": 26.232,
+      "endSec": 26.269
+    },
+    {
+      "text": "mercado",
+      "startSec": 26.269,
+      "endSec": 26.639
+    },
+    {
+      "text": "y",
+      "startSec": 26.852,
+      "endSec": 26.954
+    },
+    {
+      "text": "ese",
+      "startSec": 26.954,
+      "endSec": 27.13
+    },
+    {
+      "text": "es",
+      "startSec": 27.13,
+      "endSec": 27.223
+    },
+    {
+      "text": "el",
+      "startSec": 27.223,
+      "endSec": 27.297
+    },
+    {
+      "text": "trabajo",
+      "startSec": 27.297,
+      "endSec": 27.621
+    },
+    {
+      "text": "de",
+      "startSec": 27.621,
+      "endSec": 27.704
+    },
+    {
+      "text": "tu",
+      "startSec": 27.704,
+      "endSec": 27.778
+    },
+    {
+      "text": "Valorador",
+      "startSec": 27.778,
+      "endSec": 28.223
+    },
+    {
+      "text": "Pero",
+      "startSec": 28.463,
+      "endSec": 28.593
+    },
+    {
+      "text": "consigues",
+      "startSec": 28.593,
+      "endSec": 28.991
+    },
+    {
+      "text": "pocos",
+      "startSec": 28.991,
+      "endSec": 29.222
+    },
+    {
+      "text": "compradores",
+      "startSec": 29.222,
+      "endSec": 29.75
+    },
+    {
+      "text": "y",
+      "startSec": 29.972,
+      "endSec": 30.018
+    },
+    {
+      "text": "los",
+      "startSec": 30.018,
+      "endSec": 30.167
+    },
+    {
+      "text": "pocos",
+      "startSec": 30.167,
+      "endSec": 30.398
+    },
+    {
+      "text": "que",
+      "startSec": 30.398,
+      "endSec": 30.463
+    },
+    {
+      "text": "llegan",
+      "startSec": 30.463,
+      "endSec": 30.694
+    },
+    {
+      "text": "ofrecen",
+      "startSec": 30.694,
+      "endSec": 31.009
+    },
+    {
+      "text": "mucho",
+      "startSec": 31.009,
+      "endSec": 31.278
+    },
+    {
+      "text": "menos",
+      "startSec": 31.278,
+      "endSec": 31.537
+    },
+    {
+      "text": "de",
+      "startSec": 31.537,
+      "endSec": 31.593
+    },
+    {
+      "text": "lo",
+      "startSec": 31.593,
+      "endSec": 31.657
+    },
+    {
+      "text": "que",
+      "startSec": 31.657,
+      "endSec": 31.731
+    },
+    {
+      "text": "esperabas",
+      "startSec": 31.732,
+      "endSec": 32.25
+    },
+    {
+      "text": "Necesitas",
+      "startSec": 32.5,
+      "endSec": 32.926
+    },
+    {
+      "text": "que",
+      "startSec": 32.926,
+      "endSec": 33.009
+    },
+    {
+      "text": "tu",
+      "startSec": 33.009,
+      "endSec": 33.083
+    },
+    {
+      "text": "casa",
+      "startSec": 33.083,
+      "endSec": 33.278
+    },
+    {
+      "text": "destaque",
+      "startSec": 33.278,
+      "endSec": 33.62
+    },
+    {
+      "text": "desde",
+      "startSec": 33.62,
+      "endSec": 33.806
+    },
+    {
+      "text": "el",
+      "startSec": 33.806,
+      "endSec": 33.861
+    },
+    {
+      "text": "primer",
+      "startSec": 33.861,
+      "endSec": 34.093
+    },
+    {
+      "text": "segundo",
+      "startSec": 34.093,
+      "endSec": 34.463
+    },
+    {
+      "text": "y",
+      "startSec": 34.704,
+      "endSec": 34.806
+    },
+    {
+      "text": "ese",
+      "startSec": 34.806,
+      "endSec": 35.0
+    },
+    {
+      "text": "es",
+      "startSec": 35.0,
+      "endSec": 35.102
+    },
+    {
+      "text": "el",
+      "startSec": 35.102,
+      "endSec": 35.185
+    },
+    {
+      "text": "trabajo",
+      "startSec": 35.185,
+      "endSec": 35.509
+    },
+    {
+      "text": "de",
+      "startSec": 35.509,
+      "endSec": 35.593
+    },
+    {
+      "text": "tu",
+      "startSec": 35.593,
+      "endSec": 35.667
+    },
+    {
+      "text": "Fotógrafo",
+      "startSec": 35.667,
+      "endSec": 36.176
+    },
+    {
+      "text": "Publicas",
+      "startSec": 36.444,
+      "endSec": 36.75
+    },
+    {
+      "text": "destacados",
+      "startSec": 36.75,
+      "endSec": 37.194
+    },
+    {
+      "text": "en",
+      "startSec": 37.194,
+      "endSec": 37.259
+    },
+    {
+      "text": "portales",
+      "startSec": 37.259,
+      "endSec": 37.704
+    },
+    {
+      "text": "lanzas",
+      "startSec": 37.935,
+      "endSec": 38.204
+    },
+    {
+      "text": "campañas",
+      "startSec": 38.204,
+      "endSec": 38.676
+    },
+    {
+      "text": "y",
+      "startSec": 38.676,
+      "endSec": 38.741
+    },
+    {
+      "text": "pones",
+      "startSec": 38.741,
+      "endSec": 39.009
+    },
+    {
+      "text": "un",
+      "startSec": 39.009,
+      "endSec": 39.102
+    },
+    {
+      "text": "cartel",
+      "startSec": 39.102,
+      "endSec": 39.38
+    },
+    {
+      "text": "llamativo",
+      "startSec": 39.38,
+      "endSec": 39.852
+    },
+    {
+      "text": "Eso",
+      "startSec": 40.102,
+      "endSec": 40.287
+    },
+    {
+      "text": "es",
+      "startSec": 40.287,
+      "endSec": 40.37
+    },
+    {
+      "text": "un",
+      "startSec": 40.37,
+      "endSec": 40.463
+    },
+    {
+      "text": "plan",
+      "startSec": 40.463,
+      "endSec": 40.611
+    },
+    {
+      "text": "de",
+      "startSec": 40.611,
+      "endSec": 40.657
+    },
+    {
+      "text": "marketing",
+      "startSec": 40.657,
+      "endSec": 41.065
+    },
+    {
+      "text": "y",
+      "startSec": 41.333,
+      "endSec": 41.407
+    },
+    {
+      "text": "ese",
+      "startSec": 41.407,
+      "endSec": 41.574
+    },
+    {
+      "text": "es",
+      "startSec": 41.574,
+      "endSec": 41.667
+    },
+    {
+      "text": "el",
+      "startSec": 41.667,
+      "endSec": 41.741
+    },
+    {
+      "text": "trabajo",
+      "startSec": 41.741,
+      "endSec": 42.056
+    },
+    {
+      "text": "de",
+      "startSec": 42.056,
+      "endSec": 42.139
+    },
+    {
+      "text": "tu",
+      "startSec": 42.139,
+      "endSec": 42.204
+    },
+    {
+      "text": "Especialista",
+      "startSec": 42.204,
+      "endSec": 42.704
+    },
+    {
+      "text": "en",
+      "startSec": 42.704,
+      "endSec": 42.759
+    },
+    {
+      "text": "Marketing",
+      "startSec": 42.759,
+      "endSec": 43.204
+    },
+    {
+      "text": "Pero",
+      "startSec": 43.472,
+      "endSec": 43.593
+    },
+    {
+      "text": "justo",
+      "startSec": 43.593,
+      "endSec": 43.88
+    },
+    {
+      "text": "antes",
+      "startSec": 43.88,
+      "endSec": 44.102
+    },
+    {
+      "text": "de",
+      "startSec": 44.102,
+      "endSec": 44.148
+    },
+    {
+      "text": "firmar",
+      "startSec": 44.148,
+      "endSec": 44.454
+    },
+    {
+      "text": "el",
+      "startSec": 44.694,
+      "endSec": 44.768
+    },
+    {
+      "text": "comprador",
+      "startSec": 44.769,
+      "endSec": 45.167
+    },
+    {
+      "text": "se",
+      "startSec": 45.167,
+      "endSec": 45.25
+    },
+    {
+      "text": "arrepiente",
+      "startSec": 45.25,
+      "endSec": 45.769
+    },
+    {
+      "text": "Perdimos",
+      "startSec": 46.037,
+      "endSec": 46.37
+    },
+    {
+      "text": "tres",
+      "startSec": 46.37,
+      "endSec": 46.546
+    },
+    {
+      "text": "meses",
+      "startSec": 46.546,
+      "endSec": 46.898
+    },
+    {
+      "text": "y",
+      "startSec": 46.898,
+      "endSec": 46.963
+    },
+    {
+      "text": "paramos",
+      "startSec": 46.963,
+      "endSec": 47.324
+    },
+    {
+      "text": "toda",
+      "startSec": 47.324,
+      "endSec": 47.518
+    },
+    {
+      "text": "la",
+      "startSec": 47.519,
+      "endSec": 47.583
+    },
+    {
+      "text": "campaña",
+      "startSec": 47.583,
+      "endSec": 48.046
+    },
+    {
+      "text": "Para",
+      "startSec": 48.306,
+      "endSec": 48.473
+    },
+    {
+      "text": "evitarlo",
+      "startSec": 48.473,
+      "endSec": 48.815
+    },
+    {
+      "text": "se",
+      "startSec": 48.815,
+      "endSec": 48.908
+    },
+    {
+      "text": "firma",
+      "startSec": 48.908,
+      "endSec": 49.139
+    },
+    {
+      "text": "un",
+      "startSec": 49.139,
+      "endSec": 49.223
+    },
+    {
+      "text": "contrato",
+      "startSec": 49.223,
+      "endSec": 49.565
+    },
+    {
+      "text": "con",
+      "startSec": 49.565,
+      "endSec": 49.686
+    },
+    {
+      "text": "plazos",
+      "startSec": 49.686,
+      "endSec": 50.075
+    },
+    {
+      "text": "obligaciones",
+      "startSec": 50.288,
+      "endSec": 50.815
+    },
+    {
+      "text": "y",
+      "startSec": 50.815,
+      "endSec": 50.843
+    },
+    {
+      "text": "penalizaciones",
+      "startSec": 50.843,
+      "endSec": 51.426
+    },
+    {
+      "text": "claras",
+      "startSec": 51.426,
+      "endSec": 51.778
+    },
+    {
+      "text": "el",
+      "startSec": 51.991,
+      "endSec": 52.093
+    },
+    {
+      "text": "contrato",
+      "startSec": 52.093,
+      "endSec": 52.445
+    },
+    {
+      "text": "de",
+      "startSec": 52.445,
+      "endSec": 52.537
+    },
+    {
+      "text": "Arras",
+      "startSec": 52.538,
+      "endSec": 52.899
+    },
+    {
+      "text": "Pero",
+      "startSec": 53.157,
+      "endSec": 53.296
+    },
+    {
+      "text": "empiezan",
+      "startSec": 53.296,
+      "endSec": 53.713
+    },
+    {
+      "text": "las",
+      "startSec": 53.713,
+      "endSec": 53.852
+    },
+    {
+      "text": "dudas",
+      "startSec": 53.852,
+      "endSec": 54.259
+    },
+    {
+      "text": "Depósito",
+      "startSec": 54.55,
+      "endSec": 54.93
+    },
+    {
+      "text": "de",
+      "startSec": 54.957,
+      "endSec": 55.041
+    },
+    {
+      "text": "cinco",
+      "startSec": 55.041,
+      "endSec": 55.3
+    },
+    {
+      "text": "por",
+      "startSec": 55.3,
+      "endSec": 55.43
+    },
+    {
+      "text": "ciento",
+      "startSec": 55.43,
+      "endSec": 55.754
+    },
+    {
+      "text": "o",
+      "startSec": 55.754,
+      "endSec": 55.818
+    },
+    {
+      "text": "diez",
+      "startSec": 55.819,
+      "endSec": 56.013
+    },
+    {
+      "text": "por",
+      "startSec": 56.013,
+      "endSec": 56.124
+    },
+    {
+      "text": "ciento",
+      "startSec": 56.124,
+      "endSec": 56.476
+    },
+    {
+      "text": "Entrego",
+      "startSec": 56.759,
+      "endSec": 57.065
+    },
+    {
+      "text": "la",
+      "startSec": 57.093,
+      "endSec": 57.176
+    },
+    {
+      "text": "Nota",
+      "startSec": 57.176,
+      "endSec": 57.407
+    },
+    {
+      "text": "Simple",
+      "startSec": 57.407,
+      "endSec": 57.824
+    },
+    {
+      "text": "Qué",
+      "startSec": 58.12,
+      "endSec": 58.12
+    },
+    {
+      "text": "hacemos",
+      "startSec": 58.148,
+      "endSec": 58.426
+    },
+    {
+      "text": "con",
+      "startSec": 58.426,
+      "endSec": 58.518
+    },
+    {
+      "text": "las",
+      "startSec": 58.519,
+      "endSec": 58.602
+    },
+    {
+      "text": "derramas",
+      "startSec": 58.602,
+      "endSec": 59.018
+    },
+    {
+      "text": "el",
+      "startSec": 59.185,
+      "endSec": 59.296
+    },
+    {
+      "text": "IBI",
+      "startSec": 59.296,
+      "endSec": 59.509
+    },
+    {
+      "text": "la",
+      "startSec": 59.713,
+      "endSec": 59.778
+    },
+    {
+      "text": "Plusvalía",
+      "startSec": 59.778,
+      "endSec": 60.278
+    },
+    {
+      "text": "o",
+      "startSec": 60.278,
+      "endSec": 60.361
+    },
+    {
+      "text": "el",
+      "startSec": 60.361,
+      "endSec": 60.454
+    },
+    {
+      "text": "IIVTNU",
+      "startSec": 60.454,
+      "endSec": 62.611
+    },
+    {
+      "text": "Para",
+      "startSec": 62.861,
+      "endSec": 63.037
+    },
+    {
+      "text": "eso",
+      "startSec": 63.037,
+      "endSec": 63.222
+    },
+    {
+      "text": "haces",
+      "startSec": 63.222,
+      "endSec": 63.426
+    },
+    {
+      "text": "un",
+      "startSec": 63.426,
+      "endSec": 63.5
+    },
+    {
+      "text": "estudio",
+      "startSec": 63.5,
+      "endSec": 63.787
+    },
+    {
+      "text": "de",
+      "startSec": 63.787,
+      "endSec": 63.87
+    },
+    {
+      "text": "títulos",
+      "startSec": 63.87,
+      "endSec": 64.278
+    },
+    {
+      "text": "y",
+      "startSec": 64.528,
+      "endSec": 64.63
+    },
+    {
+      "text": "ese",
+      "startSec": 64.63,
+      "endSec": 64.806
+    },
+    {
+      "text": "es",
+      "startSec": 64.806,
+      "endSec": 64.907
+    },
+    {
+      "text": "el",
+      "startSec": 64.907,
+      "endSec": 65.0
+    },
+    {
+      "text": "trabajo",
+      "startSec": 65.0,
+      "endSec": 65.324
+    },
+    {
+      "text": "de",
+      "startSec": 65.324,
+      "endSec": 65.417
+    },
+    {
+      "text": "tu",
+      "startSec": 65.417,
+      "endSec": 65.481
+    },
+    {
+      "text": "Abogado",
+      "startSec": 65.481,
+      "endSec": 65.898
+    },
+    {
+      "text": "Los",
+      "startSec": 66.155,
+      "endSec": 66.312
+    },
+    {
+      "text": "clientes",
+      "startSec": 66.312,
+      "endSec": 66.59
+    },
+    {
+      "text": "que",
+      "startSec": 66.59,
+      "endSec": 66.655
+    },
+    {
+      "text": "llegan",
+      "startSec": 66.655,
+      "endSec": 66.932
+    },
+    {
+      "text": "quieren",
+      "startSec": 66.932,
+      "endSec": 67.108
+    },
+    {
+      "text": "negociar",
+      "startSec": 67.108,
+      "endSec": 67.423
+    },
+    {
+      "text": "tu",
+      "startSec": 67.423,
+      "endSec": 67.479
+    },
+    {
+      "text": "precio",
+      "startSec": 67.479,
+      "endSec": 67.803
+    },
+    {
+      "text": "así",
+      "startSec": 68.025,
+      "endSec": 68.21
+    },
+    {
+      "text": "que",
+      "startSec": 68.21,
+      "endSec": 68.284
+    },
+    {
+      "text": "buscas",
+      "startSec": 68.284,
+      "endSec": 68.553
+    },
+    {
+      "text": "argumentos",
+      "startSec": 68.553,
+      "endSec": 69.053
+    },
+    {
+      "text": "métricas",
+      "startSec": 69.257,
+      "endSec": 69.627
+    },
+    {
+      "text": "y",
+      "startSec": 69.627,
+      "endSec": 69.655
+    },
+    {
+      "text": "opciones",
+      "startSec": 69.655,
+      "endSec": 70.006
+    },
+    {
+      "text": "para",
+      "startSec": 70.007,
+      "endSec": 70.127
+    },
+    {
+      "text": "defenderlo",
+      "startSec": 70.127,
+      "endSec": 70.581
+    },
+    {
+      "text": "y",
+      "startSec": 70.581,
+      "endSec": 70.618
+    },
+    {
+      "text": "cerrar",
+      "startSec": 70.618,
+      "endSec": 70.877
+    },
+    {
+      "text": "en",
+      "startSec": 70.877,
+      "endSec": 70.942
+    },
+    {
+      "text": "tus",
+      "startSec": 70.942,
+      "endSec": 71.043
+    },
+    {
+      "text": "condiciones",
+      "startSec": 71.043,
+      "endSec": 71.627
+    },
+    {
+      "text": "Ese",
+      "startSec": 71.889,
+      "endSec": 72.093
+    },
+    {
+      "text": "es",
+      "startSec": 72.093,
+      "endSec": 72.222
+    },
+    {
+      "text": "el",
+      "startSec": 72.222,
+      "endSec": 72.315
+    },
+    {
+      "text": "trabajo",
+      "startSec": 72.315,
+      "endSec": 72.639
+    },
+    {
+      "text": "de",
+      "startSec": 72.639,
+      "endSec": 72.731
+    },
+    {
+      "text": "tu",
+      "startSec": 72.731,
+      "endSec": 72.806
+    },
+    {
+      "text": "Negociador",
+      "startSec": 72.806,
+      "endSec": 73.25
+    },
+    {
+      "text": "o",
+      "startSec": 73.25,
+      "endSec": 73.296
+    },
+    {
+      "text": "Closer",
+      "startSec": 73.296,
+      "endSec": 73.694
+    },
+    {
+      "text": "Valorador",
+      "startSec": 73.957,
+      "endSec": 74.476
+    },
+    {
+      "text": "Fotógrafo",
+      "startSec": 74.68,
+      "endSec": 75.207
+    },
+    {
+      "text": "Especialista",
+      "startSec": 75.42,
+      "endSec": 75.92
+    },
+    {
+      "text": "en",
+      "startSec": 75.92,
+      "endSec": 75.976
+    },
+    {
+      "text": "Marketing",
+      "startSec": 75.976,
+      "endSec": 76.374
+    },
+    {
+      "text": "Abogado",
+      "startSec": 76.587,
+      "endSec": 76.994
+    },
+    {
+      "text": "Negociador",
+      "startSec": 77.207,
+      "endSec": 77.689
+    },
+    {
+      "text": "entre",
+      "startSec": 78.087,
+      "endSec": 78.254
+    },
+    {
+      "text": "tanta",
+      "startSec": 78.254,
+      "endSec": 78.467
+    },
+    {
+      "text": "gente",
+      "startSec": 78.467,
+      "endSec": 78.717
+    },
+    {
+      "text": "podrías",
+      "startSec": 78.717,
+      "endSec": 79.031
+    },
+    {
+      "text": "montar",
+      "startSec": 79.031,
+      "endSec": 79.244
+    },
+    {
+      "text": "un",
+      "startSec": 79.244,
+      "endSec": 79.318
+    },
+    {
+      "text": "partido",
+      "startSec": 79.319,
+      "endSec": 79.633
+    },
+    {
+      "text": "de",
+      "startSec": 79.633,
+      "endSec": 79.689
+    },
+    {
+      "text": "fútbol",
+      "startSec": 79.689,
+      "endSec": 80.096
+    },
+    {
+      "text": "Y",
+      "startSec": 80.352,
+      "endSec": 80.417
+    },
+    {
+      "text": "tu",
+      "startSec": 80.417,
+      "endSec": 80.518
+    },
+    {
+      "text": "teléfono",
+      "startSec": 80.519,
+      "endSec": 80.907
+    },
+    {
+      "text": "no",
+      "startSec": 80.907,
+      "endSec": 81.083
+    },
+    {
+      "text": "para",
+      "startSec": 81.083,
+      "endSec": 81.25
+    },
+    {
+      "text": "de",
+      "startSec": 81.25,
+      "endSec": 81.324
+    },
+    {
+      "text": "sonar",
+      "startSec": 81.324,
+      "endSec": 81.694
+    },
+    {
+      "text": "De",
+      "startSec": 81.954,
+      "endSec": 82.093
+    },
+    {
+      "text": "tanto",
+      "startSec": 82.093,
+      "endSec": 82.278
+    },
+    {
+      "text": "hablar",
+      "startSec": 82.278,
+      "endSec": 82.445
+    },
+    {
+      "text": "con",
+      "startSec": 82.445,
+      "endSec": 82.556
+    },
+    {
+      "text": "tu",
+      "startSec": 82.556,
+      "endSec": 82.602
+    },
+    {
+      "text": "equipo",
+      "startSec": 82.602,
+      "endSec": 82.889
+    },
+    {
+      "text": "no",
+      "startSec": 82.889,
+      "endSec": 83.028
+    },
+    {
+      "text": "te",
+      "startSec": 83.028,
+      "endSec": 83.102
+    },
+    {
+      "text": "da",
+      "startSec": 83.102,
+      "endSec": 83.186
+    },
+    {
+      "text": "tiempo",
+      "startSec": 83.186,
+      "endSec": 83.445
+    },
+    {
+      "text": "de",
+      "startSec": 83.445,
+      "endSec": 83.5
+    },
+    {
+      "text": "atender",
+      "startSec": 83.5,
+      "endSec": 83.778
+    },
+    {
+      "text": "a",
+      "startSec": 83.778,
+      "endSec": 83.797
+    },
+    {
+      "text": "los",
+      "startSec": 83.797,
+      "endSec": 83.899
+    },
+    {
+      "text": "compradores",
+      "startSec": 83.899,
+      "endSec": 84.38
+    },
+    {
+      "text": "ni",
+      "startSec": 84.602,
+      "endSec": 84.667
+    },
+    {
+      "text": "de",
+      "startSec": 84.667,
+      "endSec": 84.741
+    },
+    {
+      "text": "prestarle",
+      "startSec": 84.741,
+      "endSec": 85.065
+    },
+    {
+      "text": "atención",
+      "startSec": 85.065,
+      "endSec": 85.389
+    },
+    {
+      "text": "a",
+      "startSec": 85.389,
+      "endSec": 85.417
+    },
+    {
+      "text": "tu",
+      "startSec": 85.417,
+      "endSec": 85.5
+    },
+    {
+      "text": "trabajo",
+      "startSec": 85.5,
+      "endSec": 85.871
+    },
+    {
+      "text": "tu",
+      "startSec": 86.065,
+      "endSec": 86.13
+    },
+    {
+      "text": "familia",
+      "startSec": 86.13,
+      "endSec": 86.593
+    },
+    {
+      "text": "o",
+      "startSec": 86.593,
+      "endSec": 86.658
+    },
+    {
+      "text": "tu",
+      "startSec": 86.658,
+      "endSec": 86.741
+    },
+    {
+      "text": "vida",
+      "startSec": 86.741,
+      "endSec": 87.047
+    },
+    {
+      "text": "Ese",
+      "startSec": 87.306,
+      "endSec": 87.509
+    },
+    {
+      "text": "es",
+      "startSec": 87.509,
+      "endSec": 87.63
+    },
+    {
+      "text": "el",
+      "startSec": 87.63,
+      "endSec": 87.722
+    },
+    {
+      "text": "trabajo",
+      "startSec": 87.722,
+      "endSec": 88.065
+    },
+    {
+      "text": "de",
+      "startSec": 88.065,
+      "endSec": 88.167
+    },
+    {
+      "text": "tu",
+      "startSec": 88.167,
+      "endSec": 88.25
+    },
+    {
+      "text": "Asesor",
+      "startSec": 88.25,
+      "endSec": 88.556
+    },
+    {
+      "text": "Inmobiliario",
+      "startSec": 88.556,
+      "endSec": 89.167
+    },
+    {
+      "text": "Hacer",
+      "startSec": 89.417,
+      "endSec": 89.694
+    },
+    {
+      "text": "todo",
+      "startSec": 89.694,
+      "endSec": 89.898
+    },
+    {
+      "text": "por",
+      "startSec": 89.898,
+      "endSec": 90.037
+    },
+    {
+      "text": "ti",
+      "startSec": 90.037,
+      "endSec": 90.194
+    },
+    {
+      "text": "para",
+      "startSec": 90.417,
+      "endSec": 90.546
+    },
+    {
+      "text": "que",
+      "startSec": 90.546,
+      "endSec": 90.62
+    },
+    {
+      "text": "no",
+      "startSec": 90.62,
+      "endSec": 90.713
+    },
+    {
+      "text": "te",
+      "startSec": 90.713,
+      "endSec": 90.787
+    },
+    {
+      "text": "preocupes",
+      "startSec": 90.787,
+      "endSec": 91.176
+    },
+    {
+      "text": "más",
+      "startSec": 91.176,
+      "endSec": 91.361
+    },
+    {
+      "text": "que",
+      "startSec": 91.361,
+      "endSec": 91.444
+    },
+    {
+      "text": "por",
+      "startSec": 91.444,
+      "endSec": 91.565
+    },
+    {
+      "text": "ir",
+      "startSec": 91.565,
+      "endSec": 91.648
+    },
+    {
+      "text": "a",
+      "startSec": 91.648,
+      "endSec": 91.676
+    },
+    {
+      "text": "firmar",
+      "startSec": 91.676,
+      "endSec": 91.954
+    },
+    {
+      "text": "el",
+      "startSec": 91.954,
+      "endSec": 92.046
+    },
+    {
+      "text": "día",
+      "startSec": 92.046,
+      "endSec": 92.213
+    },
+    {
+      "text": "de",
+      "startSec": 92.213,
+      "endSec": 92.278
+    },
+    {
+      "text": "la",
+      "startSec": 92.278,
+      "endSec": 92.333
+    },
+    {
+      "text": "notaría",
+      "startSec": 92.333,
+      "endSec": 92.778
+    }
+  ]
+}
